@@ -1,0 +1,24 @@
+reset
+import step "step/fnsf_cut_min0.001.step" heal
+body all scale 0.1
+merge tolerance 0.003
+imprint all
+merge all
+webcut volume 10 12 15 16 20 24 25 26 27 28 29 35 41 52 54 with plane yplane offset 0
+imprint all
+merge all
+playback "assign_blocks_cut_min0.001.jou"
+surface all in volume 1 to 60 size 2
+surface all in volume 1 to 60 scheme trimesh
+mesh surface all in volume 1 to 60
+import step "step/plasma_cut_min0.001.step"  heal
+volume 61 scale 0.1
+volume 61 rename "plasma_plasma_plasma_1"
+create block 61
+block 61 add volume 61
+create material 5 name "plasma"
+block 61 material "plasma"
+surface all in volume 61 size 10
+surface all in volume 61 scheme trimesh
+mesh surface all in volume 61
+check export dagmc "dagmc/dagmc_case3_cut_min0.001.h5m" overwrite

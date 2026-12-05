@@ -1,0 +1,1117 @@
+create material 1 name "cu"
+create material 2 name "steel"
+create material 3 name "w"
+create material 4 name "li"
+create block 1
+block 1 add vol with name "cu_pf_pf3_1"
+block 1 material "cu"
+create block 2
+block 2 add vol with name "cu_pf_pf4_1"
+block 2 material "cu"
+create block 3
+block 3 add vol with name "cu_pf_pf5_1"
+block 3 material "cu"
+create block 4
+block 4 add vol with name "steel_support_pf5_1"
+block 4 material "steel"
+create block 5
+block 5 add vol with name "steel_support_pf5_2"
+block 5 material "steel"
+create block 6
+block 6 add vol with name "steel_support_pf5_3"
+block 6 material "steel"
+create block 7
+block 7 add vol with name "steel_support_pf5_4"
+block 7 material "steel"
+create block 8
+block 8 add vol with name "steel_support_pf5_5"
+block 8 material "steel"
+create block 9
+block 9 add vol with name "steel_support_pf5_6"
+block 9 material "steel"
+create block 10
+block 10 add vol with name "steel_support_pf5_7"
+block 10 material "steel"
+create block 11
+block 11 add vol with name "steel_support_pf5_8"
+block 11 material "steel"
+create block 12
+block 12 add vol with name "steel_support_pf5_9"
+block 12 material "steel"
+create block 13
+block 13 add vol with name "steel_support_pf5_10"
+block 13 material "steel"
+create block 14
+block 14 add vol with name "steel_support_pf5_11"
+block 14 material "steel"
+create block 15
+block 15 add vol with name "steel_support_pf5_12"
+block 15 material "steel"
+create block 16
+block 16 add vol with name "steel_support_pf5_13"
+block 16 material "steel"
+create block 17
+block 17 add vol with name "steel_support_pf5_14"
+block 17 material "steel"
+create block 18
+block 18 add vol with name "steel_cryostat_lower_1"
+block 18 material "steel"
+create block 19
+block 19 add vol with name "cu_tfcs_wedge_1"
+block 19 material "cu"
+create block 20
+block 20 add vol with name "cu_tfcs_wedge_2"
+block 20 material "cu"
+create block 21
+block 21 add vol with name "cu_tfcs_wedge_3"
+block 21 material "cu"
+create block 22
+block 22 add vol with name "cu_tfcs_wedge_4"
+block 22 material "cu"
+create block 23
+block 23 add vol with name "cu_tfcs_wedge_5"
+block 23 material "cu"
+create block 24
+block 24 add vol with name "cu_tfcs_wedge_6"
+block 24 material "cu"
+create block 25
+block 25 add vol with name "cu_tfcs_wedge_7"
+block 25 material "cu"
+create block 26
+block 26 add vol with name "cu_tfcs_wedge_8"
+block 26 material "cu"
+create block 27
+block 27 add vol with name "cu_tfcs_wedge_9"
+block 27 material "cu"
+create block 28
+block 28 add vol with name "cu_tfcs_wedge_10"
+block 28 material "cu"
+create block 29
+block 29 add vol with name "cu_tfcs_wedge_11"
+block 29 material "cu"
+create block 30
+block 30 add vol with name "cu_tfcs_wedge_12"
+block 30 material "cu"
+create block 31
+block 31 add vol with name "cu_tfcs_wedge_13"
+block 31 material "cu"
+create block 32
+block 32 add vol with name "cu_tfcs_wedge_14"
+block 32 material "cu"
+create block 33
+block 33 add vol with name "cu_tfcs_wedge_15"
+block 33 material "cu"
+create block 34
+block 34 add vol with name "cu_tfcs_wedge_16"
+block 34 material "cu"
+create block 35
+block 35 add vol with name "cu_tfcs_wedge_17"
+block 35 material "cu"
+create block 36
+block 36 add vol with name "cu_tfcs_wedge_18"
+block 36 material "cu"
+create block 37
+block 37 add vol with name "cu_tfcs_wedge_19"
+block 37 material "cu"
+create block 38
+block 38 add vol with name "cu_tfcs_wedge_20"
+block 38 material "cu"
+create block 39
+block 39 add vol with name "cu_tfcs_pf_1"
+block 39 material "cu"
+create block 40
+block 40 add vol with name "cu_tfcs_pf_2"
+block 40 material "cu"
+create block 41
+block 41 add vol with name "cu_cs_cs_1"
+block 41 material "cu"
+create block 42
+block 42 add vol with name "cu_cs_cs_2"
+block 42 material "cu"
+create block 43
+block 43 add vol with name "cu_cs_cs_3"
+block 43 material "cu"
+create block 44
+block 44 add vol with name "cu_cs_cs_4"
+block 44 material "cu"
+create block 45
+block 45 add vol with name "cu_cs_cs_5"
+block 45 material "cu"
+create block 46
+block 46 add vol with name "cu_cs_cs_6"
+block 46 material "cu"
+create block 47
+block 47 add vol with name "cu_cs_cs_7"
+block 47 material "cu"
+create block 48
+block 48 add vol with name "cu_tfcs_pf_3"
+block 48 material "cu"
+create block 49
+block 49 add vol with name "cu_tfcs_pf_4"
+block 49 material "cu"
+create block 50
+block 50 add vol with name "cu_cs_cs_8"
+block 50 material "cu"
+create block 51
+block 51 add vol with name "cu_cs_cs_9"
+block 51 material "cu"
+create block 52
+block 52 add vol with name "cu_cs_cs_10"
+block 52 material "cu"
+create block 53
+block 53 add vol with name "cu_cs_cs_11"
+block 53 material "cu"
+create block 54
+block 54 add vol with name "cu_cs_cs_12"
+block 54 material "cu"
+create block 55
+block 55 add vol with name "cu_cs_cs_13"
+block 55 material "cu"
+create block 56
+block 56 add vol with name "cu_cs_cs_14"
+block 56 material "cu"
+create block 57
+block 57 add vol with name "steel_vv_outer_1"
+block 57 material "steel"
+create block 58
+block 58 add vol with name "steel_vv_vacuumvessel_1"
+block 58 material "steel"
+create block 59
+block 59 add vol with name "steel_vv_outer_2"
+block 59 material "steel"
+create block 60
+block 60 add vol with name "steel_vv_vacuumvessel_2"
+block 60 material "steel"
+create block 61
+block 61 add vol with name "steel_vv_vacuumvessel_3"
+block 61 material "steel"
+create block 62
+block 62 add vol with name "steel_vv_vacuumvessel_4"
+block 62 material "steel"
+create block 63
+block 63 add vol with name "steel_vv_shield_1"
+block 63 material "steel"
+create block 64
+block 64 add vol with name "w_fw_fw_1"
+block 64 material "w"
+create block 65
+block 65 add vol with name "w_fw_fw_2"
+block 65 material "w"
+create block 66
+block 66 add vol with name "steel_div_backing_1"
+block 66 material "steel"
+create block 67
+block 67 add vol with name "w_div_divertor_1"
+block 67 material "w"
+create block 68
+block 68 add vol with name "w_div_divertor_2"
+block 68 material "w"
+create block 69
+block 69 add vol with name "w_div_divertor_3"
+block 69 material "w"
+create block 70
+block 70 add vol with name "w_div_divertor_4"
+block 70 material "w"
+create block 71
+block 71 add vol with name "w_div_divertor_5"
+block 71 material "w"
+create block 72
+block 72 add vol with name "steel_div_backing_2"
+block 72 material "steel"
+create block 73
+block 73 add vol with name "w_div_divertor_6"
+block 73 material "w"
+create block 74
+block 74 add vol with name "w_div_divertor_7"
+block 74 material "w"
+create block 75
+block 75 add vol with name "w_div_divertor_8"
+block 75 material "w"
+create block 76
+block 76 add vol with name "w_div_divertor_9"
+block 76 material "w"
+create block 77
+block 77 add vol with name "w_div_divertor_10"
+block 77 material "w"
+create block 78
+block 78 add vol with name "steel_div_backing_3"
+block 78 material "steel"
+create block 79
+block 79 add vol with name "w_div_divertor_11"
+block 79 material "w"
+create block 80
+block 80 add vol with name "w_div_divertor_12"
+block 80 material "w"
+create block 81
+block 81 add vol with name "w_div_divertor_13"
+block 81 material "w"
+create block 82
+block 82 add vol with name "w_div_divertor_14"
+block 82 material "w"
+create block 83
+block 83 add vol with name "w_div_divertor_15"
+block 83 material "w"
+create block 84
+block 84 add vol with name "w_div_divertor_16"
+block 84 material "w"
+create block 85
+block 85 add vol with name "steel_div_backing_4"
+block 85 material "steel"
+create block 86
+block 86 add vol with name "w_div_divertor_17"
+block 86 material "w"
+create block 87
+block 87 add vol with name "w_div_divertor_18"
+block 87 material "w"
+create block 88
+block 88 add vol with name "w_div_divertor_19"
+block 88 material "w"
+create block 89
+block 89 add vol with name "w_div_divertor_20"
+block 89 material "w"
+create block 90
+block 90 add vol with name "w_div_divertor_21"
+block 90 material "w"
+create block 91
+block 91 add vol with name "cu_pf_pf3_2"
+block 91 material "cu"
+create block 92
+block 92 add vol with name "cu_pf_pf4_2"
+block 92 material "cu"
+create block 93
+block 93 add vol with name "cu_pf_pf5_2"
+block 93 material "cu"
+create block 94
+block 94 add vol with name "steel_support_pf5_15"
+block 94 material "steel"
+create block 95
+block 95 add vol with name "steel_support_pf5_16"
+block 95 material "steel"
+create block 96
+block 96 add vol with name "steel_support_pf5_17"
+block 96 material "steel"
+create block 97
+block 97 add vol with name "steel_support_pf5_18"
+block 97 material "steel"
+create block 98
+block 98 add vol with name "steel_support_pf5_19"
+block 98 material "steel"
+create block 99
+block 99 add vol with name "steel_support_pf5_20"
+block 99 material "steel"
+create block 100
+block 100 add vol with name "steel_vv_vacuumvessel_5"
+block 100 material "steel"
+create block 101
+block 101 add vol with name "steel_vv_vacuumvessel_6"
+block 101 material "steel"
+create block 102
+block 102 add vol with name "steel_vv_vacuumvessel_7"
+block 102 material "steel"
+create block 103
+block 103 add vol with name "steel_cryostat_pf5_1"
+block 103 material "steel"
+create block 104
+block 104 add vol with name "w_fw_fw_3"
+block 104 material "w"
+create block 105
+block 105 add vol with name "steel_blanket_blanket_1"
+block 105 material "steel"
+create block 106
+block 106 add vol with name "steel_blanket_blanket_2"
+block 106 material "steel"
+create block 107
+block 107 add vol with name "w_fw_fw_4"
+block 107 material "w"
+create block 108
+block 108 add vol with name "steel_blanket_blanket_3"
+block 108 material "steel"
+create block 109
+block 109 add vol with name "steel_blanket_blanket_4"
+block 109 material "steel"
+create block 110
+block 110 add vol with name "steel_sr_pair_1"
+block 110 material "steel"
+create block 111
+block 111 add vol with name "w_fw_fw_5"
+block 111 material "w"
+create block 112
+block 112 add vol with name "steel_blanket_blanket_5"
+block 112 material "steel"
+create block 113
+block 113 add vol with name "steel_blanket_blanket_6"
+block 113 material "steel"
+create block 114
+block 114 add vol with name "w_fw_fw_6"
+block 114 material "w"
+create block 115
+block 115 add vol with name "steel_blanket_blanket_7"
+block 115 material "steel"
+create block 116
+block 116 add vol with name "steel_blanket_blanket_8"
+block 116 material "steel"
+create block 117
+block 117 add vol with name "steel_sr_pair_2"
+block 117 material "steel"
+create block 118
+block 118 add vol with name "w_fw_fw_7"
+block 118 material "w"
+create block 119
+block 119 add vol with name "w_fw_fw_8"
+block 119 material "w"
+create block 120
+block 120 add vol with name "w_fw_fw_9"
+block 120 material "w"
+create block 121
+block 121 add vol with name "w_fw_fw_10"
+block 121 material "w"
+create block 122
+block 122 add vol with name "w_fw_fw_11"
+block 122 material "w"
+create block 123
+block 123 add vol with name "steel_blanket_blanket_9"
+block 123 material "steel"
+create block 124
+block 124 add vol with name "steel_blanket_blanket_10"
+block 124 material "steel"
+create block 125
+block 125 add vol with name "steel_blanket_blanket_11"
+block 125 material "steel"
+create block 126
+block 126 add vol with name "steel_blanket_blanket_12"
+block 126 material "steel"
+create block 127
+block 127 add vol with name "steel_blanket_blanket_13"
+block 127 material "steel"
+create block 128
+block 128 add vol with name "steel_blanket_blanket_14"
+block 128 material "steel"
+create block 129
+block 129 add vol with name "steel_blanket_blanket_15"
+block 129 material "steel"
+create block 130
+block 130 add vol with name "steel_blanket_blanket_16"
+block 130 material "steel"
+create block 131
+block 131 add vol with name "steel_blanket_blanket_17"
+block 131 material "steel"
+create block 132
+block 132 add vol with name "steel_blanket_blanket_18"
+block 132 material "steel"
+create block 133
+block 133 add vol with name "steel_sr_pair_3"
+block 133 material "steel"
+create block 134
+block 134 add vol with name "steel_sr_pair_4"
+block 134 material "steel"
+create block 135
+block 135 add vol with name "w_fw_fw_12"
+block 135 material "w"
+create block 136
+block 136 add vol with name "steel_blanket_blanket_19"
+block 136 material "steel"
+create block 137
+block 137 add vol with name "steel_blanket_blanket_20"
+block 137 material "steel"
+create block 138
+block 138 add vol with name "li_breeding_blanketfillouter_1"
+block 138 material "li"
+create block 139
+block 139 add vol with name "li_breeding_blanketfillinner_1"
+block 139 material "li"
+create block 140
+block 140 add vol with name "steel_sr_manifold_1"
+block 140 material "steel"
+create block 141
+block 141 add vol with name "steel_sr_manifold_2"
+block 141 material "steel"
+create block 142
+block 142 add vol with name "steel_sr_manifold_3"
+block 142 material "steel"
+create block 143
+block 143 add vol with name "steel_sr_manifold_4"
+block 143 material "steel"
+create block 144
+block 144 add vol with name "steel_sr_pair_5"
+block 144 material "steel"
+create block 145
+block 145 add vol with name "w_div_outboard_1"
+block 145 material "w"
+create block 146
+block 146 add vol with name "w_div_outboard_2"
+block 146 material "w"
+create block 147
+block 147 add vol with name "w_div_outboard_3"
+block 147 material "w"
+create block 148
+block 148 add vol with name "w_div_outboard_4"
+block 148 material "w"
+create block 149
+block 149 add vol with name "w_div_outboard_5"
+block 149 material "w"
+create block 150
+block 150 add vol with name "w_div_outboard_6"
+block 150 material "w"
+create block 151
+block 151 add vol with name "w_div_outboard_7"
+block 151 material "w"
+create block 152
+block 152 add vol with name "w_div_outboard_8"
+block 152 material "w"
+create block 153
+block 153 add vol with name "w_div_outboard_9"
+block 153 material "w"
+create block 154
+block 154 add vol with name "w_div_outboard_10"
+block 154 material "w"
+create block 155
+block 155 add vol with name "w_div_outboard_11"
+block 155 material "w"
+create block 156
+block 156 add vol with name "w_div_outboard_12"
+block 156 material "w"
+create block 157
+block 157 add vol with name "w_div_outboard_13"
+block 157 material "w"
+create block 158
+block 158 add vol with name "w_div_outboard_14"
+block 158 material "w"
+create block 159
+block 159 add vol with name "w_div_outboard_15"
+block 159 material "w"
+create block 160
+block 160 add vol with name "w_div_outboard_16"
+block 160 material "w"
+create block 161
+block 161 add vol with name "w_div_outboard_17"
+block 161 material "w"
+create block 162
+block 162 add vol with name "w_div_outboard_18"
+block 162 material "w"
+create block 163
+block 163 add vol with name "w_div_outboard_19"
+block 163 material "w"
+create block 164
+block 164 add vol with name "w_div_outboard_20"
+block 164 material "w"
+create block 165
+block 165 add vol with name "w_div_outboard_21"
+block 165 material "w"
+create block 166
+block 166 add vol with name "w_div_outboard_22"
+block 166 material "w"
+create block 167
+block 167 add vol with name "w_div_outboard_23"
+block 167 material "w"
+create block 168
+block 168 add vol with name "w_div_outboard_24"
+block 168 material "w"
+create block 169
+block 169 add vol with name "w_div_outboard_25"
+block 169 material "w"
+create block 170
+block 170 add vol with name "w_div_outboard_26"
+block 170 material "w"
+create block 171
+block 171 add vol with name "w_div_outboard_27"
+block 171 material "w"
+create block 172
+block 172 add vol with name "w_div_outboard_28"
+block 172 material "w"
+create block 173
+block 173 add vol with name "w_div_outboard_29"
+block 173 material "w"
+create block 174
+block 174 add vol with name "w_div_outboard_30"
+block 174 material "w"
+create block 175
+block 175 add vol with name "w_div_outboard_31"
+block 175 material "w"
+create block 176
+block 176 add vol with name "w_div_outboard_32"
+block 176 material "w"
+create block 177
+block 177 add vol with name "w_div_outboard_33"
+block 177 material "w"
+create block 178
+block 178 add vol with name "w_div_outboard_34"
+block 178 material "w"
+create block 179
+block 179 add vol with name "w_div_outboard_35"
+block 179 material "w"
+create block 180
+block 180 add vol with name "w_div_outboard_36"
+block 180 material "w"
+create block 181
+block 181 add vol with name "w_div_outboard_37"
+block 181 material "w"
+create block 182
+block 182 add vol with name "w_div_outboard_38"
+block 182 material "w"
+create block 183
+block 183 add vol with name "w_div_outboard_39"
+block 183 material "w"
+create block 184
+block 184 add vol with name "w_div_outboard_40"
+block 184 material "w"
+create block 185
+block 185 add vol with name "steel_div_backingoutboard_1"
+block 185 material "steel"
+create block 186
+block 186 add vol with name "steel_div_backingoutboard_2"
+block 186 material "steel"
+create block 187
+block 187 add vol with name "steel_div_backingoutboard_3"
+block 187 material "steel"
+create block 188
+block 188 add vol with name "steel_div_backingoutboard_4"
+block 188 material "steel"
+create block 189
+block 189 add vol with name "steel_div_backingoutboard_5"
+block 189 material "steel"
+create block 190
+block 190 add vol with name "steel_div_backingoutboard_6"
+block 190 material "steel"
+create block 191
+block 191 add vol with name "steel_div_backingoutboard_7"
+block 191 material "steel"
+create block 192
+block 192 add vol with name "steel_div_backingoutboard_8"
+block 192 material "steel"
+create block 193
+block 193 add vol with name "steel_div_backingoutboard_9"
+block 193 material "steel"
+create block 194
+block 194 add vol with name "steel_div_backingoutboard_10"
+block 194 material "steel"
+create block 195
+block 195 add vol with name "steel_div_backingoutboard_11"
+block 195 material "steel"
+create block 196
+block 196 add vol with name "steel_div_backingoutboard_12"
+block 196 material "steel"
+create block 197
+block 197 add vol with name "steel_div_backingoutboard_13"
+block 197 material "steel"
+create block 198
+block 198 add vol with name "steel_div_backingoutboard_14"
+block 198 material "steel"
+create block 199
+block 199 add vol with name "steel_div_backingoutboard_15"
+block 199 material "steel"
+create block 200
+block 200 add vol with name "steel_div_backingoutboard_16"
+block 200 material "steel"
+create block 201
+block 201 add vol with name "steel_div_backingoutboard_17"
+block 201 material "steel"
+create block 202
+block 202 add vol with name "steel_div_backingoutboard_18"
+block 202 material "steel"
+create block 203
+block 203 add vol with name "steel_div_backingoutboard_19"
+block 203 material "steel"
+create block 204
+block 204 add vol with name "steel_div_backingoutboard_20"
+block 204 material "steel"
+create block 205
+block 205 add vol with name "steel_div_backingoutboard_21"
+block 205 material "steel"
+create block 206
+block 206 add vol with name "steel_div_backingoutboard_22"
+block 206 material "steel"
+create block 207
+block 207 add vol with name "steel_div_backingoutboard_23"
+block 207 material "steel"
+create block 208
+block 208 add vol with name "steel_div_backingoutboard_24"
+block 208 material "steel"
+create block 209
+block 209 add vol with name "steel_div_backingoutboard_25"
+block 209 material "steel"
+create block 210
+block 210 add vol with name "steel_div_backingoutboard_26"
+block 210 material "steel"
+create block 211
+block 211 add vol with name "steel_div_backingoutboard_27"
+block 211 material "steel"
+create block 212
+block 212 add vol with name "steel_div_backingoutboard_28"
+block 212 material "steel"
+create block 213
+block 213 add vol with name "steel_div_backingoutboard_29"
+block 213 material "steel"
+create block 214
+block 214 add vol with name "steel_div_backingoutboard_30"
+block 214 material "steel"
+create block 215
+block 215 add vol with name "steel_div_backingoutboard_31"
+block 215 material "steel"
+create block 216
+block 216 add vol with name "steel_div_backingoutboard_32"
+block 216 material "steel"
+create block 217
+block 217 add vol with name "steel_div_backingoutboard_33"
+block 217 material "steel"
+create block 218
+block 218 add vol with name "steel_div_backingoutboard_34"
+block 218 material "steel"
+create block 219
+block 219 add vol with name "steel_div_backingoutboard_35"
+block 219 material "steel"
+create block 220
+block 220 add vol with name "steel_div_backingoutboard_36"
+block 220 material "steel"
+create block 221
+block 221 add vol with name "steel_div_backingoutboard_37"
+block 221 material "steel"
+create block 222
+block 222 add vol with name "steel_div_backingoutboard_38"
+block 222 material "steel"
+create block 223
+block 223 add vol with name "steel_div_backingoutboard_39"
+block 223 material "steel"
+create block 224
+block 224 add vol with name "steel_div_backingoutboard_40"
+block 224 material "steel"
+create block 225
+block 225 add vol with name "steel_nbi_nbi_1"
+block 225 material "steel"
+create block 226
+block 226 add vol with name "steel_nbi_nbi_2"
+block 226 material "steel"
+create block 227
+block 227 add vol with name "steel_nbi_nbi_3"
+block 227 material "steel"
+create block 228
+block 228 add vol with name "steel_tbm_tbm_1"
+block 228 material "steel"
+create block 229
+block 229 add vol with name "steel_tbm_tbm_2"
+block 229 material "steel"
+create block 230
+block 230 add vol with name "steel_tbm_tbm_3"
+block 230 material "steel"
+create block 231
+block 231 add vol with name "steel_fci_fci_1"
+block 231 material "steel"
+create block 232
+block 232 add vol with name "steel_fci_fci_2"
+block 232 material "steel"
+create block 233
+block 233 add vol with name "steel_fci_fci_3"
+block 233 material "steel"
+create block 234
+block 234 add vol with name "steel_fci_fci_4"
+block 234 material "steel"
+create block 235
+block 235 add vol with name "steel_fci_fci_5"
+block 235 material "steel"
+create block 236
+block 236 add vol with name "steel_vv_side_1"
+block 236 material "steel"
+create block 237
+block 237 add vol with name "steel_vv_side_2"
+block 237 material "steel"
+create block 238
+block 238 add vol with name "steel_vv_side_3"
+block 238 material "steel"
+create block 239
+block 239 add vol with name "steel_vv_side_4"
+block 239 material "steel"
+create block 240
+block 240 add vol with name "steel_vv_side_5"
+block 240 material "steel"
+create block 241
+block 241 add vol with name "steel_vv_side_6"
+block 241 material "steel"
+create block 242
+block 242 add vol with name "steel_vv_side_7"
+block 242 material "steel"
+create block 243
+block 243 add vol with name "steel_vv_side_8"
+block 243 material "steel"
+create block 244
+block 244 add vol with name "steel_vv_side_9"
+block 244 material "steel"
+create block 245
+block 245 add vol with name "steel_vv_side_10"
+block 245 material "steel"
+create block 246
+block 246 add vol with name "steel_vv_side_11"
+block 246 material "steel"
+create block 247
+block 247 add vol with name "steel_vv_side_12"
+block 247 material "steel"
+create block 248
+block 248 add vol with name "steel_vv_side_13"
+block 248 material "steel"
+create block 249
+block 249 add vol with name "steel_vv_side_14"
+block 249 material "steel"
+create block 250
+block 250 add vol with name "steel_vv_side_15"
+block 250 material "steel"
+create block 251
+block 251 add vol with name "steel_vv_side_16"
+block 251 material "steel"
+create block 252
+block 252 add vol with name "steel_vv_side_17"
+block 252 material "steel"
+create block 253
+block 253 add vol with name "steel_vv_side_18"
+block 253 material "steel"
+create block 254
+block 254 add vol with name "steel_vv_side_19"
+block 254 material "steel"
+create block 255
+block 255 add vol with name "steel_vv_side_20"
+block 255 material "steel"
+create block 256
+block 256 add vol with name "steel_vv_top_1"
+block 256 material "steel"
+create block 257
+block 257 add vol with name "steel_vv_top_2"
+block 257 material "steel"
+create block 258
+block 258 add vol with name "steel_vv_top_3"
+block 258 material "steel"
+create block 259
+block 259 add vol with name "steel_vv_top_4"
+block 259 material "steel"
+create block 260
+block 260 add vol with name "steel_vv_top_5"
+block 260 material "steel"
+create block 261
+block 261 add vol with name "steel_vv_top_6"
+block 261 material "steel"
+create block 262
+block 262 add vol with name "steel_vv_top_7"
+block 262 material "steel"
+create block 263
+block 263 add vol with name "steel_vv_top_8"
+block 263 material "steel"
+create block 264
+block 264 add vol with name "steel_vv_top_9"
+block 264 material "steel"
+create block 265
+block 265 add vol with name "steel_vv_top_10"
+block 265 material "steel"
+create block 266
+block 266 add vol with name "steel_vv_top_11"
+block 266 material "steel"
+create block 267
+block 267 add vol with name "steel_vv_top_12"
+block 267 material "steel"
+create block 268
+block 268 add vol with name "steel_vv_top_13"
+block 268 material "steel"
+create block 269
+block 269 add vol with name "steel_vv_top_14"
+block 269 material "steel"
+create block 270
+block 270 add vol with name "steel_vv_top_15"
+block 270 material "steel"
+create block 271
+block 271 add vol with name "steel_vv_top_16"
+block 271 material "steel"
+create block 272
+block 272 add vol with name "steel_vv_top_17"
+block 272 material "steel"
+create block 273
+block 273 add vol with name "steel_vv_top_18"
+block 273 material "steel"
+create block 274
+block 274 add vol with name "steel_vv_top_19"
+block 274 material "steel"
+create block 275
+block 275 add vol with name "steel_vv_top_20"
+block 275 material "steel"
+create block 276
+block 276 add vol with name "li_breeding_blanketfillinner_2"
+block 276 material "li"
+create block 277
+block 277 add vol with name "li_breeding_blanketfillouter_2"
+block 277 material "li"
+create block 278
+block 278 add vol with name "li_breeding_blanketfillinner_3"
+block 278 material "li"
+create block 279
+block 279 add vol with name "li_breeding_blanketfillouter_3"
+block 279 material "li"
+create block 280
+block 280 add vol with name "li_breeding_blanketfillinner_4"
+block 280 material "li"
+create block 281
+block 281 add vol with name "li_breeding_blanketfillouter_4"
+block 281 material "li"
+create block 282
+block 282 add vol with name "li_breeding_blanketfillinner_5"
+block 282 material "li"
+create block 283
+block 283 add vol with name "li_breeding_blanketfillouter_5"
+block 283 material "li"
+create block 284
+block 284 add vol with name "li_breeding_blanketfillouter_6"
+block 284 material "li"
+create block 285
+block 285 add vol with name "li_breeding_blanketfillinner_6"
+block 285 material "li"
+create block 286
+block 286 add vol with name "li_breeding_blanketfillouter_7"
+block 286 material "li"
+create block 287
+block 287 add vol with name "li_breeding_blanketfillinner_7"
+block 287 material "li"
+create block 288
+block 288 add vol with name "li_breeding_blanketfillouter_8"
+block 288 material "li"
+create block 289
+block 289 add vol with name "li_breeding_blanketfillinner_8"
+block 289 material "li"
+create block 290
+block 290 add vol with name "li_breeding_blanketfillouter_9"
+block 290 material "li"
+create block 291
+block 291 add vol with name "li_breeding_blanketfillinner_9"
+block 291 material "li"
+create block 292
+block 292 add vol with name "li_breeding_blanketfillouter_10"
+block 292 material "li"
+create block 293
+block 293 add vol with name "li_breeding_blanketfillinner_10"
+block 293 material "li"
+create block 294
+block 294 add vol with name "li_breeding_breeding_1"
+block 294 material "li"
+create block 295
+block 295 add vol with name "li_breeding_breeding_2"
+block 295 material "li"
+create block 296
+block 296 add vol with name "li_breeding_breeding_3"
+block 296 material "li"
+create block 297
+block 297 add vol with name "li_breeding_breeding_4"
+block 297 material "li"
+create block 298
+block 298 add vol with name "li_breeding_breeding_5"
+block 298 material "li"
+create block 299
+block 299 add vol with name "li_breeding_breeding_6"
+block 299 material "li"
+create block 300
+block 300 add vol with name "li_breeding_breeding_7"
+block 300 material "li"
+create block 301
+block 301 add vol with name "li_breeding_breeding_8"
+block 301 material "li"
+create block 302
+block 302 add vol with name "li_breeding_breeding_9"
+block 302 material "li"
+create block 303
+block 303 add vol with name "li_breeding_breeding_10"
+block 303 material "li"
+create block 304
+block 304 add vol with name "li_breeding_breeding_11"
+block 304 material "li"
+create block 305
+block 305 add vol with name "li_breeding_breeding_12"
+block 305 material "li"
+create block 306
+block 306 add vol with name "li_breeding_breeding_13"
+block 306 material "li"
+create block 307
+block 307 add vol with name "li_breeding_breeding_14"
+block 307 material "li"
+create block 308
+block 308 add vol with name "li_breeding_breeding_15"
+block 308 material "li"
+create block 309
+block 309 add vol with name "li_breeding_breeding_16"
+block 309 material "li"
+create block 310
+block 310 add vol with name "li_breeding_breeding_17"
+block 310 material "li"
+create block 311
+block 311 add vol with name "li_breeding_breeding_18"
+block 311 material "li"
+create block 312
+block 312 add vol with name "li_breeding_breeding_19"
+block 312 material "li"
+create block 313
+block 313 add vol with name "li_breeding_breeding_20"
+block 313 material "li"
+create block 314
+block 314 add vol with name "li_breeding_breeding_21"
+block 314 material "li"
+create block 315
+block 315 add vol with name "li_breeding_breeding_22"
+block 315 material "li"
+create block 316
+block 316 add vol with name "li_breeding_breeding_23"
+block 316 material "li"
+create block 317
+block 317 add vol with name "li_breeding_breeding_24"
+block 317 material "li"
+create block 318
+block 318 add vol with name "li_breeding_breeding_25"
+block 318 material "li"
+create block 319
+block 319 add vol with name "li_breeding_breeding_26"
+block 319 material "li"
+create block 320
+block 320 add vol with name "li_breeding_breeding_27"
+block 320 material "li"
+create block 321
+block 321 add vol with name "li_breeding_breeding_28"
+block 321 material "li"
+create block 322
+block 322 add vol with name "li_breeding_breeding_29"
+block 322 material "li"
+create block 323
+block 323 add vol with name "li_breeding_breeding_30"
+block 323 material "li"
+create block 324
+block 324 add vol with name "li_breeding_breeding_31"
+block 324 material "li"
+create block 325
+block 325 add vol with name "li_breeding_breeding_32"
+block 325 material "li"
+create block 326
+block 326 add vol with name "li_breeding_breeding_33"
+block 326 material "li"
+create block 327
+block 327 add vol with name "li_breeding_breeding_34"
+block 327 material "li"
+create block 328
+block 328 add vol with name "li_breeding_breeding_35"
+block 328 material "li"
+create block 329
+block 329 add vol with name "steel_portplug_tbm_1"
+block 329 material "steel"
+create block 330
+block 330 add vol with name "steel_portplug_tbm_2"
+block 330 material "steel"
+create block 331
+block 331 add vol with name "steel_portplug_tbm_3"
+block 331 material "steel"
+create block 332
+block 332 add vol with name "steel_portplug_tbm_4"
+block 332 material "steel"
+create block 333
+block 333 add vol with name "steel_portplug_mtm_1"
+block 333 material "steel"
+create block 334
+block 334 add vol with name "li_breeding_breeding_36"
+block 334 material "li"
+create block 335
+block 335 add vol with name "steel_tbm_insertcase_1"
+block 335 material "steel"
+create block 336
+block 336 add vol with name "steel_tbm_insertcase_2"
+block 336 material "steel"
+create block 337
+block 337 add vol with name "steel_tbm_insertcase_3"
+block 337 material "steel"
+create block 338
+block 338 add vol with name "steel_tbm_insertcase_4"
+block 338 material "steel"
+create block 339
+block 339 add vol with name "steel_tbm_insertcase_5"
+block 339 material "steel"
+create block 340
+block 340 add vol with name "steel_tbm_insertcase_6"
+block 340 material "steel"
+create block 341
+block 341 add vol with name "steel_tbm_insertcase_7"
+block 341 material "steel"
+create block 342
+block 342 add vol with name "steel_tbm_insertcase_8"
+block 342 material "steel"
+create block 343
+block 343 add vol with name "steel_tbm_insertcase_9"
+block 343 material "steel"
+create block 344
+block 344 add vol with name "steel_tbm_insertcase_10"
+block 344 material "steel"
+create block 345
+block 345 add vol with name "steel_tbm_insertcase_11"
+block 345 material "steel"
+create block 346
+block 346 add vol with name "steel_tbm_insertcase_12"
+block 346 material "steel"
+create block 347
+block 347 add vol with name "steel_tbm_insertcase_13"
+block 347 material "steel"
+create block 348
+block 348 add vol with name "steel_tbm_insertcase_14"
+block 348 material "steel"
+create block 349
+block 349 add vol with name "steel_tbm_insertcase_15"
+block 349 material "steel"
+create block 350
+block 350 add vol with name "steel_tbm_insertcase_16"
+block 350 material "steel"
+create block 351
+block 351 add vol with name "steel_tbm_insertcase_17"
+block 351 material "steel"
+create block 352
+block 352 add vol with name "steel_tbm_insertcase_18"
+block 352 material "steel"
+create block 353
+block 353 add vol with name "steel_tbm_insertcase_19"
+block 353 material "steel"
+create block 354
+block 354 add vol with name "steel_tbm_insertcase_20"
+block 354 material "steel"
+create block 355
+block 355 add vol with name "steel_tbm_insertcase_21"
+block 355 material "steel"
+create block 356
+block 356 add vol with name "steel_tbm_insertcase_22"
+block 356 material "steel"
+create block 357
+block 357 add vol with name "steel_tbm_insertcase_23"
+block 357 material "steel"
+create block 358
+block 358 add vol with name "steel_tbm_insertcase_24"
+block 358 material "steel"
+create block 359
+block 359 add vol with name "steel_tbm_insertcase_25"
+block 359 material "steel"
+create block 360
+block 360 add vol with name "steel_tbm_insertcase_26"
+block 360 material "steel"
+create block 361
+block 361 add vol with name "steel_tbm_insertcase_27"
+block 361 material "steel"
+create block 362
+block 362 add vol with name "steel_tbm_insertcase_28"
+block 362 material "steel"
+create block 363
+block 363 add vol with name "steel_tbm_insertcase_29"
+block 363 material "steel"
+create block 364
+block 364 add vol with name "steel_tbm_insertcase_30"
+block 364 material "steel"
+create block 365
+block 365 add vol with name "steel_tbm_insertcase_31"
+block 365 material "steel"
+create block 366
+block 366 add vol with name "steel_tbm_insertcase_32"
+block 366 material "steel"
+create block 367
+block 367 add vol with name "steel_tbm_insertcase_33"
+block 367 material "steel"
+create block 368
+block 368 add vol with name "steel_tbm_insertcase_34"
+block 368 material "steel"
+create block 369
+block 369 add vol with name "steel_tbm_insertcase_35"
+block 369 material "steel"
+create block 370
+block 370 add vol with name "steel_tbm_insertcase_36"
+block 370 material "steel"
+create block 371
+block 371 add vol with name "steel_tbm_insertcase_37"
+block 371 material "steel"

@@ -1,0 +1,48 @@
+
+undo on
+reset
+
+import step "step/fnsf_renamed.step" heal
+body all scale 0.1
+volume 100 rename "steel_vv_vacuumvessel_4"
+volume 62 rename "steel_vv_vacuumvessel_5"
+
+merge tolerance 0.003
+imprint all
+merge all
+
+remove sliver surface volume all lengthlimit 0.005
+imprint all
+merge all
+
+
+webcut volume 19 to 39 with cylinder radius 2 axis z center 0 0 0
+delete volume 372 to 392
+imprint all
+merge all
+
+playback "assign_blocks.jou"
+
+webcut volume 1 2 3 18 21 31 39 40 41 42 43 45 47 48 49 50 51 52 54 56 64 65 66 68 72 75 78 80 85 88 91 92 93 111 112 113 114 115 116 117 120 127 128 134 135 136 137 138 139 144 152 162 172 182 192 202 212 222 227 263 280 281 282 283 288 289 with plane yplane offset 0
+imprint all
+merge all
+
+
+
+set trimesher coarse off
+surface all size 2
+surface all scheme trimesh
+mesh surface all
+
+import step "step/plasma.step" heal
+volume 431 scale 0.1
+volume 431 rename "plasma_plasma_plasma_1"
+create block 372
+block 372 add volume 431
+create material 5 name "plasma"
+block 372 material "plasma"
+surface all in volume 431 size 10
+surface all in volume 431 scheme trimesh
+mesh surface all in volume 431
+
+check export dagmc "dagmc/dagmc_cubit_with_plasma_v2.h5m" overwrite

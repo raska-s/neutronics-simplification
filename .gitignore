@@ -1,0 +1,17 @@
+*.step
+*.stp
+*.cub
+*.cub5
+*.h5m
+*.sat
+*.stl
+*.zip
+*.log
+*.vti
+*.npy
+statepoint*
+summary.h5
+tallies.out
+__pycache__/
+*.png
+*.pdf

@@ -1,0 +1,41 @@
+{
+  "geometries": [
+    {
+      "label": "base",
+      "stem": "fnsf_cubit_mesh_steps_with_plasma",
+      "p": null,
+      "in_paper": true,
+      "journal_path": ".\\journal_scripts_tagged\\fnsf_cubit_mesh_steps_with_plasma.txt"
+    },
+    {
+      "label": "p_1e-1",
+      "stem": "fnsf_cubit_mesh_steps_with_plasma_cut_0.001",
+      "p": "1e-1",
+      "in_paper": true,
+      "journal_path": ".\\journal_scripts_tagged\\fnsf_cubit_mesh_steps_with_plasma_cut_0.001.txt"
+    },
+    {
+      "label": "p_1e-2",
+      "stem": "fnsf_cubit_mesh_steps_with_plasma_cut_0.0001",
+      "p": "1e-2",
+      "in_paper": true,
+      "journal_path": ".\\journal_scripts_tagged\\fnsf_cubit_mesh_steps_with_plasma_cut_0.0001.txt"
+    },
+    {
+      "label": "p_1e-3",
+      "stem": "fnsf_cubit_mesh_steps_with_plasma_cut_0.00001",
+      "p": "1e-3",
+      "in_paper": true,
+      "journal_path": ".\\journal_scripts_tagged\\fnsf_cubit_mesh_steps_with_plasma_cut_0.00001.txt"
+    },
+    {
+      "label": "p_1e-4",
+      "stem": "fnsf_cubit_mesh_steps_with_plasma_cut_0.000001",
+      "p": "1e-4",
+      "in_paper": true,
+      "journal_path": ".\\journal_scripts_tagged\\fnsf_cubit_mesh_steps_with_plasma_cut_0.000001.txt"
+    }
+  ],
+  "reps": 3,
+  "export_mode": "unchecked"
+}

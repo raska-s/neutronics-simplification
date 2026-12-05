@@ -1,0 +1,70 @@
+reset
+import step "step/fnsf_cut_min0.00001.step" heal
+body all scale 0.1
+volume 80 rename "steel_vv_vacuumvessel_5"
+
+#@phase repair_geom repair
+delete volume 113
+#@auto
+#@phase repair_geom repair
+import step "step/steel_blanket_blanket_17.stp" heal
+#@auto
+#@phase repair_geom repair
+volume 299 scale 100
+#@auto
+#@phase repair_geom repair
+volume 299 rename "steel_blanket_blanket_17"
+#@auto
+#@phase repair_geom repair
+volume 299 id 113
+#@auto
+
+merge tolerance 0.003
+imprint all
+merge all
+
+webcut volume 5 6 7 8 19 20 21 23 24 with cylinder radius 2 axis z center 0 0 0
+delete volume 299 to 307
+imprint all
+merge all
+
+webcut volume 257 7 17 25 26 27 28 29 31 33 34 35 36 37 46 48 52 55 58 60 65 68 71 72 73 80 85 93 94 95 96 97 98 99 102 109 110 117 118 119 120 121 134 144 154 164 174 184 194 204 209 249 250 251 252 256 with plane yplane offset 0
+imprint all
+merge all
+volume 328 rename "steel_vv_vacuumvessel_5"
+volume 329 rename "steel_vv_vacuumvessel_5@A"
+
+regularize surface 6120
+regularize surface 6122
+regularize surface 6124
+regularize surface 6082
+regularize surface 6084
+regularize surface 4950
+
+collapse curve 16121 vertex 4740
+collapse curve 16142 vertex 5210
+
+regularize surface 4805
+regularize surface 4806
+regularize surface 2729
+regularize surface 4798
+regularize surface 2736
+merge all
+
+playback "assign_blocks_cut_min0.00001.jou"
+surface all in volume 1 to 340 size 2
+surface all in volume 1 to 340 scheme trimesh
+mesh surface all in volume 1 to 340
+
+import step "step/plasma_cut_min0.00001.step" heal
+volume 341 scale 0.1
+volume 341 rename "plasma_plasma_plasma_1"
+create block 341
+block 341 add volume 341
+create material 5 name "plasma"
+block 341 material "plasma"
+surface all in volume 341 size 10
+surface all in volume 341 scheme trimesh
+mesh surface all in volume 341
+
+check export dagmc "dagmc/dagmc_case3_cut_min0.00001.h5m" overwrite

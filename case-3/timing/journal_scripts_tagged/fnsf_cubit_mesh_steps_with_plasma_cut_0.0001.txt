@@ -1,0 +1,44 @@
+reset
+import step "step/fnsf_cut_min0.0001.step" heal
+body all scale 0.1
+merge tolerance 0.003
+imprint all
+merge all
+regularize surface 1823
+webcut volume 5 to 24 with cylinder radius 2 axis z center 0 0 0
+delete volume 219 to 238
+imprint all
+merge all
+webcut volume 7 17 25 26 27 28 29 31 33 40 41 42 44 48 50 55 56 57 70 82 83 84 85 86 87 88 91 100 111 117 128 138 148 158 165 193 194 195 196 201 with plane yplane offset 0
+imprint all
+merge all
+collapse curve 9375 vertex 6034
+create brick x 1 y 1 z 1
+move volume 260 location -138 100.753433 -27.501463
+#@phase repair_geom repair
+webcut volume 260 with plane zplane offset -27.501463
+#@auto
+unite volume 92 with volume 260
+unite volume 103 with volume 261
+imprint volume 92 103
+merge all
+collapse curve 11441 vertex 3081
+#@phase repair_geom repair
+delete volume 118
+#@auto
+playback "assign_blocks_cut_min0.0001.jou"
+surface all in volume 1 to 259 size 2
+surface all in volume 1 to 259 scheme trimesh
+mesh surface all in volume 1 to 259
+import step "step/plasma_cut_min0.0001.step" heal
+volume 262 scale 0.1
+volume 262 rename "plasma_plasma_plasma_1"
+create block 240
+block 240 add volume 262
+create material 5 name "plasma"
+block 240 material "plasma"
+surface all in volume 262 size 10
+surface all in volume 262 scheme trimesh
+mesh surface all in volume 262
+mesh vertex 3126 3382 5903
+check export dagmc "dagmc/dagmc_case3_cut_min0.0001.h5m" overwrite

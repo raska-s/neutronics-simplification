@@ -1,0 +1,718 @@
+create material 1 name "cu"
+create material 2 name "steel"
+create material 3 name "w"
+create material 4 name "li"
+create block 1
+block 1 add volume 1
+block 1 material "steel"
+create block 2
+block 2 add volume 2
+block 2 material "steel"
+create block 3
+block 3 add volume 3
+block 3 material "steel"
+create block 4
+block 4 add volume 4
+block 4 material "steel"
+create block 5
+block 5 add volume 5
+block 5 material "cu"
+create block 6
+block 6 add volume 6
+block 6 material "cu"
+create block 7
+block 7 add volume 7
+block 7 material "cu"
+create block 8
+block 8 add volume 8
+block 8 material "cu"
+create block 9
+block 9 add volume 9
+block 9 material "cu"
+create block 10
+block 10 add volume 10
+block 10 material "cu"
+create block 11
+block 11 add volume 11
+block 11 material "cu"
+create block 12
+block 12 add volume 12
+block 12 material "cu"
+create block 13
+block 13 add volume 13
+block 13 material "cu"
+create block 14
+block 14 add volume 14
+block 14 material "cu"
+create block 15
+block 15 add volume 15
+block 15 material "cu"
+create block 16
+block 16 add volume 16
+block 16 material "cu"
+create block 17
+block 17 add volume 17
+block 17 material "cu"
+create block 18
+block 18 add volume 18
+block 18 material "cu"
+create block 19
+block 19 add volume 19
+block 19 material "cu"
+create block 20
+block 20 add volume 20
+block 20 material "cu"
+create block 21
+block 21 add volume 21
+block 21 material "cu"
+create block 22
+block 22 add volume 22
+block 22 material "cu"
+create block 23
+block 23 add volume 23
+block 23 material "cu"
+create block 24
+block 24 add volume 24
+block 24 material "cu"
+create block 25
+block 25 add volume 25
+block 25 material "cu"
+create block 26
+block 26 add volume 26
+block 26 material "cu"
+create block 27
+block 27 add volume 27
+block 27 material "cu"
+create block 28
+block 28 add volume 28
+block 28 material "cu"
+create block 29
+block 29 add volume 29
+block 29 material "cu"
+create block 30
+block 30 add volume 30
+block 30 material "cu"
+create block 31
+block 31 add volume 31
+block 31 material "cu"
+create block 32
+block 32 add volume 32
+block 32 material "cu"
+create block 33
+block 33 add volume 33
+block 33 material "cu"
+create block 34
+block 34 add volume 34
+block 34 material "steel"
+create block 35
+block 35 add volume 35
+block 35 material "steel"
+create block 36
+block 36 add volume 36
+block 36 material "steel"
+create block 37
+block 37 add volume 37
+block 37 material "steel"
+create block 38
+block 38 add volume 38
+block 38 material "steel"
+create block 39
+block 39 add volume 39
+block 39 material "steel"
+create block 40
+block 40 add volume 40
+block 40 material "w"
+create block 41
+block 41 add volume 41
+block 41 material "w"
+create block 42
+block 42 add volume 42
+block 42 material "steel"
+create block 43
+block 43 add volume 43
+block 43 material "w"
+create block 44
+block 44 add volume 44
+block 44 material "w"
+create block 45
+block 45 add volume 45
+block 45 material "w"
+create block 46
+block 46 add volume 46
+block 46 material "w"
+create block 47
+block 47 add volume 47
+block 47 material "w"
+create block 48
+block 48 add volume 48
+block 48 material "steel"
+create block 49
+block 49 add volume 49
+block 49 material "w"
+create block 50
+block 50 add volume 50
+block 50 material "w"
+create block 51
+block 51 add volume 51
+block 51 material "w"
+create block 52
+block 52 add volume 52
+block 52 material "w"
+create block 53
+block 53 add volume 53
+block 53 material "w"
+create block 54
+block 54 add volume 54
+block 54 material "w"
+create block 55
+block 55 add volume 55
+block 55 material "cu"
+create block 56
+block 56 add volume 56
+block 56 material "cu"
+create block 57
+block 57 add volume 57
+block 57 material "cu"
+create block 58
+block 58 add volume 58
+block 58 material "cu"
+create block 59
+block 59 add volume 59
+block 59 material "cu"
+create block 60
+block 60 add volume 60
+block 60 material "steel"
+create block 61
+block 61 add volume 61
+block 61 material "steel"
+create block 62
+block 62 add volume 62
+block 62 material "steel"
+create block 63
+block 63 add volume 63
+block 63 material "steel"
+create block 64
+block 64 add volume 64
+block 64 material "steel"
+create block 65
+block 65 add volume 65
+block 65 material "steel"
+create block 66
+block 66 add volume 66
+block 66 material "steel"
+create block 67
+block 67 add volume 67
+block 67 material "steel"
+create block 68
+block 68 add volume 68
+block 68 material "steel"
+create block 69
+block 69 add volume 69
+block 69 material "steel"
+create block 70
+block 70 add volume 70
+block 70 material "steel"
+create block 71
+block 71 add volume 71
+block 71 material "w"
+create block 72
+block 72 add volume 72
+block 72 material "steel"
+create block 73
+block 73 add volume 73
+block 73 material "steel"
+create block 74
+block 74 add volume 74
+block 74 material "steel"
+create block 75
+block 75 add volume 75
+block 75 material "steel"
+create block 76
+block 76 add volume 76
+block 76 material "steel"
+create block 77
+block 77 add volume 77
+block 77 material "w"
+create block 78
+block 78 add volume 78
+block 78 material "steel"
+create block 79
+block 79 add volume 79
+block 79 material "steel"
+create block 80
+block 80 add volume 80
+block 80 material "steel"
+create block 81
+block 81 add volume 81
+block 81 material "steel"
+create block 82
+block 82 add volume 82
+block 82 material "w"
+create block 83
+block 83 add volume 83
+block 83 material "steel"
+create block 84
+block 84 add volume 84
+block 84 material "steel"
+create block 85
+block 85 add volume 85
+block 85 material "w"
+create block 86
+block 86 add volume 86
+block 86 material "steel"
+create block 87
+block 87 add volume 87
+block 87 material "steel"
+create block 88
+block 88 add volume 88
+block 88 material "steel"
+create block 89
+block 89 add volume 89
+block 89 material "w"
+create block 90
+block 90 add volume 90
+block 90 material "w"
+create block 91
+block 91 add volume 91
+block 91 material "w"
+create block 92
+block 92 add volume 92
+block 92 material "w"
+create block 93
+block 93 add volume 93
+block 93 material "w"
+create block 94
+block 94 add volume 94
+block 94 material "steel"
+create block 95
+block 95 add volume 95
+block 95 material "steel"
+create block 96
+block 96 add volume 96
+block 96 material "steel"
+create block 97
+block 97 add volume 97
+block 97 material "steel"
+create block 98
+block 98 add volume 98
+block 98 material "steel"
+create block 99
+block 99 add volume 99
+block 99 material "steel"
+create block 100
+block 100 add volume 100
+block 100 material "steel"
+create block 101
+block 101 add volume 101
+block 101 material "steel"
+create block 102
+block 102 add volume 102
+block 102 material "steel"
+create block 103
+block 103 add volume 103
+block 103 material "steel"
+create block 104
+block 104 add volume 104
+block 104 material "steel"
+create block 105
+block 105 add volume 105
+block 105 material "steel"
+create block 106
+block 106 add volume 106
+block 106 material "steel"
+create block 107
+block 107 add volume 107
+block 107 material "steel"
+create block 108
+block 108 add volume 108
+block 108 material "steel"
+create block 109
+block 109 add volume 109
+block 109 material "steel"
+create block 110
+block 110 add volume 110
+block 110 material "steel"
+create block 111
+block 111 add volume 111
+block 111 material "w"
+create block 112
+block 112 add volume 112
+block 112 material "steel"
+create block 113
+block 113 add volume 113
+block 113 material "steel"
+create block 114
+block 114 add volume 114
+block 114 material "steel"
+create block 115
+block 115 add volume 115
+block 115 material "steel"
+create block 116
+block 116 add volume 116
+block 116 material "li"
+create block 117
+block 117 add volume 117
+block 117 material "li"
+create block 119
+block 119 add volume 119
+block 119 material "steel"
+create block 120
+block 120 add volume 120
+block 120 material "steel"
+create block 121
+block 121 add volume 121
+block 121 material "w"
+create block 122
+block 122 add volume 122
+block 122 material "w"
+create block 123
+block 123 add volume 123
+block 123 material "w"
+create block 124
+block 124 add volume 124
+block 124 material "w"
+create block 125
+block 125 add volume 125
+block 125 material "w"
+create block 126
+block 126 add volume 126
+block 126 material "w"
+create block 127
+block 127 add volume 127
+block 127 material "w"
+create block 128
+block 128 add volume 128
+block 128 material "w"
+create block 129
+block 129 add volume 129
+block 129 material "w"
+create block 130
+block 130 add volume 130
+block 130 material "w"
+create block 131
+block 131 add volume 131
+block 131 material "w"
+create block 132
+block 132 add volume 132
+block 132 material "w"
+create block 133
+block 133 add volume 133
+block 133 material "w"
+create block 134
+block 134 add volume 134
+block 134 material "w"
+create block 135
+block 135 add volume 135
+block 135 material "w"
+create block 136
+block 136 add volume 136
+block 136 material "w"
+create block 137
+block 137 add volume 137
+block 137 material "w"
+create block 138
+block 138 add volume 138
+block 138 material "w"
+create block 139
+block 139 add volume 139
+block 139 material "w"
+create block 140
+block 140 add volume 140
+block 140 material "w"
+create block 141
+block 141 add volume 141
+block 141 material "steel"
+create block 142
+block 142 add volume 142
+block 142 material "steel"
+create block 143
+block 143 add volume 143
+block 143 material "steel"
+create block 144
+block 144 add volume 144
+block 144 material "steel"
+create block 145
+block 145 add volume 145
+block 145 material "steel"
+create block 146
+block 146 add volume 146
+block 146 material "steel"
+create block 147
+block 147 add volume 147
+block 147 material "steel"
+create block 148
+block 148 add volume 148
+block 148 material "steel"
+create block 149
+block 149 add volume 149
+block 149 material "steel"
+create block 150
+block 150 add volume 150
+block 150 material "steel"
+create block 151
+block 151 add volume 151
+block 151 material "steel"
+create block 152
+block 152 add volume 152
+block 152 material "steel"
+create block 153
+block 153 add volume 153
+block 153 material "steel"
+create block 154
+block 154 add volume 154
+block 154 material "steel"
+create block 155
+block 155 add volume 155
+block 155 material "steel"
+create block 156
+block 156 add volume 156
+block 156 material "steel"
+create block 157
+block 157 add volume 157
+block 157 material "steel"
+create block 158
+block 158 add volume 158
+block 158 material "steel"
+create block 159
+block 159 add volume 159
+block 159 material "steel"
+create block 160
+block 160 add volume 160
+block 160 material "steel"
+create block 161
+block 161 add volume 161
+block 161 material "steel"
+create block 162
+block 162 add volume 162
+block 162 material "steel"
+create block 163
+block 163 add volume 163
+block 163 material "steel"
+create block 164
+block 164 add volume 164
+block 164 material "steel"
+create block 165
+block 165 add volume 165
+block 165 material "steel"
+create block 166
+block 166 add volume 166
+block 166 material "steel"
+create block 167
+block 167 add volume 167
+block 167 material "steel"
+create block 168
+block 168 add volume 168
+block 168 material "steel"
+create block 169
+block 169 add volume 169
+block 169 material "steel"
+create block 170
+block 170 add volume 170
+block 170 material "steel"
+create block 171
+block 171 add volume 171
+block 171 material "steel"
+create block 172
+block 172 add volume 172
+block 172 material "steel"
+create block 173
+block 173 add volume 173
+block 173 material "steel"
+create block 174
+block 174 add volume 174
+block 174 material "steel"
+create block 175
+block 175 add volume 175
+block 175 material "steel"
+create block 176
+block 176 add volume 176
+block 176 material "steel"
+create block 177
+block 177 add volume 177
+block 177 material "steel"
+create block 178
+block 178 add volume 178
+block 178 material "steel"
+create block 179
+block 179 add volume 179
+block 179 material "steel"
+create block 180
+block 180 add volume 180
+block 180 material "steel"
+create block 181
+block 181 add volume 181
+block 181 material "steel"
+create block 182
+block 182 add volume 182
+block 182 material "steel"
+create block 183
+block 183 add volume 183
+block 183 material "steel"
+create block 184
+block 184 add volume 184
+block 184 material "steel"
+create block 185
+block 185 add volume 185
+block 185 material "steel"
+create block 186
+block 186 add volume 186
+block 186 material "steel"
+create block 187
+block 187 add volume 187
+block 187 material "li"
+create block 188
+block 188 add volume 188
+block 188 material "li"
+create block 189
+block 189 add volume 189
+block 189 material "li"
+create block 190
+block 190 add volume 190
+block 190 material "li"
+create block 191
+block 191 add volume 191
+block 191 material "li"
+create block 192
+block 192 add volume 192
+block 192 material "li"
+create block 193
+block 193 add volume 193
+block 193 material "li"
+create block 194
+block 194 add volume 194
+block 194 material "li"
+create block 195
+block 195 add volume 195
+block 195 material "li"
+create block 196
+block 196 add volume 196
+block 196 material "li"
+create block 197
+block 197 add volume 197
+block 197 material "li"
+create block 198
+block 198 add volume 198
+block 198 material "li"
+create block 199
+block 199 add volume 199
+block 199 material "li"
+create block 200
+block 200 add volume 200
+block 200 material "li"
+create block 201
+block 201 add volume 201
+block 201 material "li"
+create block 202
+block 202 add volume 202
+block 202 material "li"
+create block 203
+block 203 add volume 203
+block 203 material "li"
+create block 204
+block 204 add volume 204
+block 204 material "li"
+create block 205
+block 205 add volume 205
+block 205 material "li"
+create block 206
+block 206 add volume 206
+block 206 material "li"
+create block 207
+block 207 add volume 207
+block 207 material "li"
+create block 208
+block 208 add volume 208
+block 208 material "li"
+create block 209
+block 209 add volume 209
+block 209 material "steel"
+create block 210
+block 210 add volume 210
+block 210 material "steel"
+create block 211
+block 211 add volume 211
+block 211 material "steel"
+create block 212
+block 212 add volume 212
+block 212 material "steel"
+create block 213
+block 213 add volume 213
+block 213 material "steel"
+create block 214
+block 214 add volume 214
+block 214 material "steel"
+create block 215
+block 215 add volume 215
+block 215 material "li"
+create block 216
+block 216 add volume 216
+block 216 material "steel"
+create block 217
+block 217 add volume 217
+block 217 material "steel"
+create block 218
+block 218 add volume 218
+block 218 material "steel"
+create block 239
+block 239 add volume 239
+block 239 material "cu"
+create block 240
+block 240 add volume 240
+block 240 material "cu"
+create block 241
+block 241 add volume 241
+block 241 material "cu"
+create block 242
+block 242 add volume 242
+block 242 material "cu"
+create block 243
+block 243 add volume 243
+block 243 material "cu"
+create block 244
+block 244 add volume 244
+block 244 material "cu"
+create block 245
+block 245 add volume 245
+block 245 material "cu"
+create block 246
+block 246 add volume 246
+block 246 material "cu"
+create block 247
+block 247 add volume 247
+block 247 material "cu"
+create block 248
+block 248 add volume 248
+block 248 material "steel"
+create block 249
+block 249 add volume 249
+block 249 material "steel"
+create block 250
+block 250 add volume 250
+block 250 material "cu"
+create block 251
+block 251 add volume 251
+block 251 material "cu"
+create block 252
+block 252 add volume 252
+block 252 material "cu"
+create block 253
+block 253 add volume 253
+block 253 material "steel"
+create block 254
+block 254 add volume 254
+block 254 material "steel"
+create block 255
+block 255 add volume 255
+block 255 material "w"
+create block 256
+block 256 add volume 256
+block 256 material "w"
+create block 257
+block 257 add volume 257
+block 257 material "steel"
+create block 258
+block 258 add volume 258
+block 258 material "steel"
+create block 259
+block 259 add volume 259
+block 259 material "steel"
